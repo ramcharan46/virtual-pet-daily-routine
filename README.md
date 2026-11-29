@@ -1,4 +1,4 @@
-# Virtual Pet — Daily Routine
+# Virtual Pet — Daily Routine — PRO-C36
 
 A p5.js virtual dog exercise that extends feeding and food stock management with room artwork and a time-based pet routine.
 
